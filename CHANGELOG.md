@@ -1,5 +1,12 @@
 # Changelog
 
+# [1.2.0](https://github.com/david-naski/slot-wild-rose/compare/v1.1.0...v1.2.0) (2026-11-29)
+
+
+### Features
+
+* audiosprite support in the audio manager (slot-kit 0.4.0) ([6606e6a](https://github.com/david-naski/slot-wild-rose/commit/6606e6a5e6479302a727852940820160bd41e868))
+
 # [1.1.0](https://github.com/david-naski/slot-wild-rose/compare/v1.0.0...v1.1.0) (2026-11-29)
 
 
