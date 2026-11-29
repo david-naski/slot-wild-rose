@@ -1,5 +1,12 @@
 # Changelog
 
+# [1.1.0](https://github.com/david-naski/slot-wild-rose/compare/v1.0.0...v1.1.0) (2026-11-29)
+
+
+### Features
+
+* game title and clock in the top-right corner (slot-kit 0.3.0) ([aecceb2](https://github.com/david-naski/slot-wild-rose/commit/aecceb280b8e164cd20083497db07ec1f22e5cbc))
+
 # 1.0.0 (2026-11-29)
 
 
