@@ -1,0 +1,19 @@
+{"doc":"Wild Rose - Main Background Mobile.psd","width":3477,"height":7455,"nodes":[
+{"file":"dynamites.png","path":"Dynamites","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":2108,"y":6161,"w":539,"h":450},
+{"file":"map.png","path":"Map","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":1574,"y":6217,"w":888,"h":386},
+{"file":"bag.png","path":"Bag","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":2170,"y":5586,"w":1307,"h":970},
+{"file":"bottle_floor.png","path":"Bottle floor","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":1991,"y":5933,"w":400,"h":177},
+{"file":"bullet_floor.png","path":"Bullet floor","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":2508,"y":6909,"w":197,"h":103},
+{"file":"glass_shards.png","path":"Glass shards","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":2729,"y":6615,"w":729,"h":232},
+{"file":"flames.png","path":"Flames","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":1034,"y":250,"w":1415,"h":435},
+{"file":"bg.png","path":"BG","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":0,"y":0,"w":3477,"h":7455},
+{"file":"folder_3.png","path":"Folder 3","type":"group","visible":false,"opacity":100,"blend":"NORMAL","x":2170,"y":5586,"w":1307,"h":970},
+{"file":"folder_3__folder_1.png","path":"Folder 3/Folder 1","type":"group","visible":true,"opacity":100,"blend":"NORMAL","x":2170,"y":5586,"w":1307,"h":970},
+{"file":"folder_3__folder_1__generated_image_december_05_2025_10_43pm_copy_2.png","path":"Folder 3/Folder 1/Generated Image December 05, 2025 - 10_43PM Copy 2","type":"layer","visible":false,"opacity":100,"blend":"NORMAL","x":2108,"y":6161,"w":539,"h":450},
+{"file":"folder_3__folder_1__generated_image_december_05_2025_10_43pm_copy_3.png","path":"Folder 3/Folder 1/Generated Image December 05, 2025 - 10_43PM Copy 3","type":"layer","visible":false,"opacity":100,"blend":"NORMAL","x":1574,"y":6214,"w":888,"h":389},
+{"file":"folder_3__folder_1__generated_image_december_05_2025_10_43pm_copy_4.png","path":"Folder 3/Folder 1/Generated Image December 05, 2025 - 10_43PM Copy 4","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":2170,"y":5586,"w":1307,"h":970},
+{"file":"folder_3__folder_1__generated_image_december_05_2025_10_43pm_copy_5.png","path":"Folder 3/Folder 1/Generated Image December 05, 2025 - 10_43PM Copy 5","type":"layer","visible":false,"opacity":100,"blend":"NORMAL","x":0,"y":6550,"w":993,"h":598},
+{"file":"folder_2.png","path":"Folder 2","type":"group","visible":false,"opacity":100,"blend":"NORMAL","x":0,"y":0,"w":3477,"h":7455},
+{"file":"folder_2__layer_3.png","path":"Folder 2/Layer 3","type":"layer","visible":false,"opacity":100,"blend":"MULTIPLY","x":921,"y":6384,"w":2556,"h":541},
+{"file":"folder_2__generated_image_december_05_2025_10_39pm_copy.png","path":"Folder 2/Generated Image December 05, 2025 - 10_39PM Copy","type":"layer","visible":false,"opacity":100,"blend":"NORMAL","x":0,"y":0,"w":3477,"h":7455}
+]}

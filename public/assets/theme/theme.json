@@ -1,0 +1,906 @@
+{
+ "H1": {
+  "file": "H1.webp",
+  "w": 314,
+  "h": 282,
+  "doc": "symbols",
+  "k": 0.55,
+  "src": [
+   181,
+   1330,
+   571,
+   512
+  ]
+ },
+ "H2": {
+  "file": "H2.webp",
+  "w": 299,
+  "h": 279,
+  "doc": "symbols",
+  "k": 0.55,
+  "src": [
+   843,
+   1284,
+   543,
+   507
+  ]
+ },
+ "H3": {
+  "file": "H3.webp",
+  "w": 287,
+  "h": 288,
+  "doc": "symbols",
+  "k": 0.55,
+  "src": [
+   1463,
+   1264,
+   521,
+   523
+  ]
+ },
+ "H4": {
+  "file": "H4.webp",
+  "w": 319,
+  "h": 314,
+  "doc": "symbols",
+  "k": 0.55,
+  "src": [
+   2022,
+   1210,
+   580,
+   570
+  ]
+ },
+ "BILLS": {
+  "file": "BILLS.webp",
+  "w": 362,
+  "h": 206,
+  "doc": "symbols",
+  "k": 0.55,
+  "src": [
+   2688,
+   1366,
+   659,
+   374
+  ]
+ },
+ "L1": {
+  "file": "L1.webp",
+  "w": 142,
+  "h": 208,
+  "doc": "symbols",
+  "k": 0.55,
+  "src": [
+   620,
+   2220,
+   258,
+   379
+  ]
+ },
+ "L2": {
+  "file": "L2.webp",
+  "w": 129,
+  "h": 205,
+  "doc": "symbols",
+  "k": 0.55,
+  "src": [
+   1583,
+   2242,
+   234,
+   372
+  ]
+ },
+ "L3": {
+  "file": "L3.webp",
+  "w": 126,
+  "h": 232,
+  "doc": "symbols",
+  "k": 0.55,
+  "src": [
+   1095,
+   2225,
+   229,
+   421
+  ]
+ },
+ "L4": {
+  "file": "L4.webp",
+  "w": 104,
+  "h": 205,
+  "doc": "symbols",
+  "k": 0.55,
+  "src": [
+   2019,
+   2251,
+   189,
+   372
+  ]
+ },
+ "L5": {
+  "file": "L5.webp",
+  "w": 241,
+  "h": 213,
+  "doc": "symbols",
+  "k": 0.55,
+  "src": [
+   2441,
+   2224,
+   438,
+   387
+  ]
+ },
+ "W": {
+  "file": "W.webp",
+  "w": 302,
+  "h": 394,
+  "doc": "symbols",
+  "k": 0.55,
+  "src": [
+   1394,
+   200,
+   549,
+   716
+  ]
+ },
+ "SC": {
+  "file": "SC.webp",
+  "w": 362,
+  "h": 362,
+  "doc": "symbols",
+  "k": 0.55,
+  "src": [
+   572,
+   232,
+   659,
+   659
+  ]
+ },
+ "WE": {
+  "file": "WE.webp",
+  "w": 428,
+  "h": 435,
+  "doc": "symbols",
+  "k": 0.55,
+  "src": [
+   2171,
+   224,
+   779,
+   791
+  ]
+ },
+ "EXP_RED": {
+  "file": "EXP_RED.webp",
+  "w": 565,
+  "h": 1440,
+  "doc": "symbols",
+  "k": 0.55,
+  "src": [
+   3268,
+   340,
+   1028,
+   2618
+  ]
+ },
+ "EXP_RED_GUN_L": {
+  "file": "EXP_RED_GUN_L.webp",
+  "w": 256,
+  "h": 254,
+  "doc": "symbols",
+  "k": 0.55,
+  "src": [
+   3500,
+   220,
+   465,
+   461
+  ]
+ },
+ "EXP_RED_GUN_R": {
+  "file": "EXP_RED_GUN_R.webp",
+  "w": 256,
+  "h": 253,
+  "doc": "symbols",
+  "k": 0.55,
+  "src": [
+   3703,
+   220,
+   466,
+   460
+  ]
+ },
+ "EXP_RED_VS": {
+  "file": "EXP_RED_VS.webp",
+  "w": 339,
+  "h": 236,
+  "doc": "symbols",
+  "k": 0.55,
+  "src": [
+   3502,
+   2393,
+   617,
+   429
+  ]
+ },
+ "EXP_ORANGE": {
+  "file": "EXP_ORANGE.webp",
+  "w": 570,
+  "h": 1451,
+  "doc": "symbols",
+  "k": 0.55,
+  "src": [
+   3225,
+   334,
+   1036,
+   2639
+  ]
+ },
+ "EXP_ORANGE_GUN_L": {
+  "file": "EXP_ORANGE_GUN_L.webp",
+  "w": 258,
+  "h": 255,
+  "doc": "symbols",
+  "k": 0.55,
+  "src": [
+   3459,
+   212,
+   469,
+   463
+  ]
+ },
+ "EXP_ORANGE_GUN_R": {
+  "file": "EXP_ORANGE_GUN_R.webp",
+  "w": 258,
+  "h": 255,
+  "doc": "symbols",
+  "k": 0.55,
+  "src": [
+   3664,
+   212,
+   469,
+   463
+  ]
+ },
+ "EXP_ORANGE_VS": {
+  "file": "EXP_ORANGE_VS.webp",
+  "w": 341,
+  "h": 238,
+  "doc": "symbols",
+  "k": 0.55,
+  "src": [
+   3462,
+   2403,
+   620,
+   432
+  ]
+ },
+ "BULLET": {
+  "file": "BULLET.webp",
+  "w": 40,
+  "h": 89,
+  "doc": "symbols",
+  "k": 0.55,
+  "src": [
+   3694,
+   348,
+   73,
+   162
+  ]
+ },
+ "EXP_GLOW": {
+  "file": "EXP_GLOW.webp",
+  "w": 268,
+  "h": 835,
+  "doc": "symbols",
+  "k": 0.55,
+  "src": [
+   3556,
+   723,
+   488,
+   1518
+  ]
+ },
+ "REEL_BACK": {
+  "file": "REEL_BACK.webp",
+  "w": 1070,
+  "h": 1046,
+  "doc": "panel",
+  "k": 0.55,
+  "src": [
+   1392,
+   560,
+   1946,
+   1902
+  ]
+ },
+ "FRAME": {
+  "file": "FRAME.webp",
+  "w": 1560,
+  "h": 1608,
+  "doc": "panel",
+  "k": 0.55,
+  "src": [
+   1013,
+   85,
+   2836,
+   2923
+  ],
+  "inner": [
+   251,
+   293,
+   1226,
+   1269
+  ]
+ },
+ "COUNTER": {
+  "file": "COUNTER.webp",
+  "w": 428,
+  "h": 315,
+  "doc": "counter",
+  "k": 0.2,
+  "src": [
+   1129,
+   707,
+   2142,
+   1575
+  ]
+ },
+ "LOGO": {
+  "file": "LOGO.webp",
+  "w": 1146,
+  "h": 804,
+  "doc": "logo",
+  "k": 0.4,
+  "src": [
+   812,
+   568,
+   2865,
+   2011
+  ]
+ },
+ "COIN_01": {
+  "file": "COIN_01.webp",
+  "w": 160,
+  "h": 162,
+  "doc": "coin_sequence",
+  "k": 0.26,
+  "src": [
+   596,
+   789,
+   615,
+   623
+  ]
+ },
+ "COIN_02": {
+  "file": "COIN_02.webp",
+  "w": 128,
+  "h": 164,
+  "doc": "coin_sequence",
+  "k": 0.26,
+  "src": [
+   1296,
+   789,
+   493,
+   629
+  ]
+ },
+ "COIN_03": {
+  "file": "COIN_03.webp",
+  "w": 110,
+  "h": 163,
+  "doc": "coin_sequence",
+  "k": 0.26,
+  "src": [
+   1868,
+   790,
+   422,
+   627
+  ]
+ },
+ "COIN_04": {
+  "file": "COIN_04.webp",
+  "w": 28,
+  "h": 163,
+  "doc": "coin_sequence",
+  "k": 0.26,
+  "src": [
+   2455,
+   790,
+   108,
+   626
+  ]
+ },
+ "COIN_05": {
+  "file": "COIN_05.webp",
+  "w": 109,
+  "h": 163,
+  "doc": "coin_sequence",
+  "k": 0.26,
+  "src": [
+   2689,
+   785,
+   420,
+   627
+  ]
+ },
+ "COIN_06": {
+  "file": "COIN_06.webp",
+  "w": 129,
+  "h": 163,
+  "doc": "coin_sequence",
+  "k": 0.26,
+  "src": [
+   3233,
+   786,
+   498,
+   628
+  ]
+ },
+ "COIN_07": {
+  "file": "COIN_07.webp",
+  "w": 160,
+  "h": 161,
+  "doc": "coin_sequence",
+  "k": 0.26,
+  "src": [
+   596,
+   1600,
+   614,
+   620
+  ]
+ },
+ "COIN_08": {
+  "file": "COIN_08.webp",
+  "w": 128,
+  "h": 163,
+  "doc": "coin_sequence",
+  "k": 0.26,
+  "src": [
+   1295,
+   1599,
+   494,
+   627
+  ]
+ },
+ "COIN_09": {
+  "file": "COIN_09.webp",
+  "w": 108,
+  "h": 163,
+  "doc": "coin_sequence",
+  "k": 0.26,
+  "src": [
+   1870,
+   1598,
+   417,
+   627
+  ]
+ },
+ "COIN_10": {
+  "file": "COIN_10.webp",
+  "w": 29,
+  "h": 162,
+  "doc": "coin_sequence",
+  "k": 0.26,
+  "src": [
+   2456,
+   1602,
+   110,
+   623
+  ]
+ },
+ "COIN_11": {
+  "file": "COIN_11.webp",
+  "w": 110,
+  "h": 164,
+  "doc": "coin_sequence",
+  "k": 0.26,
+  "src": [
+   2688,
+   1596,
+   422,
+   629
+  ]
+ },
+ "COIN_12": {
+  "file": "COIN_12.webp",
+  "w": 130,
+  "h": 163,
+  "doc": "coin_sequence",
+  "k": 0.26,
+  "src": [
+   3231,
+   1597,
+   501,
+   628
+  ]
+ },
+ "BG_MAIN": {
+  "file": "BG_MAIN.jpg",
+  "w": 2982,
+  "h": 1391,
+  "doc": "main_background",
+  "k": 0.4,
+  "src": [
+   0,
+   0,
+   7455,
+   3477
+  ]
+ },
+ "BG_MAIN_FLAMES": {
+  "file": "BG_MAIN_FLAMES.webp",
+  "w": 1357,
+  "h": 825,
+  "doc": "main_background",
+  "k": 0.4,
+  "src": [
+   2564,
+   30,
+   3392,
+   2063
+  ]
+ },
+ "BG_MAIN_P": {
+  "file": "BG_MAIN_P.jpg",
+  "w": 1321,
+  "h": 2833,
+  "doc": "main_background_mobile",
+  "k": 0.38,
+  "src": [
+   0,
+   0,
+   3477,
+   7455
+  ]
+ },
+ "BG_MAIN_P_FLAMES": {
+  "file": "BG_MAIN_P_FLAMES.webp",
+  "w": 538,
+  "h": 165,
+  "doc": "main_background_mobile",
+  "k": 0.38,
+  "src": [
+   1034,
+   250,
+   1415,
+   435
+  ]
+ },
+ "BG_BONUS": {
+  "file": "BG_BONUS.jpg",
+  "w": 2982,
+  "h": 1391,
+  "doc": "bonus_background",
+  "k": 0.4,
+  "src": [
+   0,
+   0,
+   7455,
+   3477
+  ]
+ },
+ "BG_BONUS_FIRE": {
+  "file": "BG_BONUS_FIRE.webp",
+  "w": 919,
+  "h": 1048,
+  "doc": "bonus_background",
+  "k": 0.4,
+  "src": [
+   5158,
+   0,
+   2297,
+   2621
+  ]
+ },
+ "BG_BONUS_P": {
+  "file": "BG_BONUS_P.jpg",
+  "w": 1321,
+  "h": 2833,
+  "doc": "bonus_background_mobile",
+  "k": 0.38,
+  "src": [
+   0,
+   0,
+   3477,
+   7455
+  ]
+ },
+ "BG_BONUS_P_FIRE": {
+  "file": "BG_BONUS_P_FIRE.webp",
+  "w": 1090,
+  "h": 1582,
+  "doc": "bonus_background_mobile",
+  "k": 0.38,
+  "src": [
+   608,
+   2665,
+   2869,
+   4162
+  ]
+ },
+ "CHAR_COAT": {
+  "file": "CHAR_COAT.webp",
+  "w": 362,
+  "h": 639,
+  "doc": "character",
+  "k": 0.42,
+  "src": [
+   1948,
+   1206,
+   863,
+   1522
+  ]
+ },
+ "CHAR_RIGHT_ARM": {
+  "file": "CHAR_RIGHT_ARM.webp",
+  "w": 175,
+  "h": 458,
+  "doc": "character",
+  "k": 0.42,
+  "src": [
+   1904,
+   557,
+   416,
+   1090
+  ]
+ },
+ "CHAR_TORSO": {
+  "file": "CHAR_TORSO.webp",
+  "w": 171,
+  "h": 346,
+  "doc": "character",
+  "k": 0.42,
+  "src": [
+   2072,
+   485,
+   408,
+   825
+  ]
+ },
+ "CHAR_JACKET_LEFT": {
+  "file": "CHAR_JACKET_LEFT.webp",
+  "w": 161,
+  "h": 291,
+  "doc": "character",
+  "k": 0.42,
+  "src": [
+   2262,
+   527,
+   383,
+   694
+  ]
+ },
+ "CHAR_BANDOLIER": {
+  "file": "CHAR_BANDOLIER.webp",
+  "w": 150,
+  "h": 163,
+  "doc": "character",
+  "k": 0.42,
+  "src": [
+   2128,
+   715,
+   357,
+   387
+  ]
+ },
+ "CHAR_HANDKERCHIEF": {
+  "file": "CHAR_HANDKERCHIEF.webp",
+  "w": 146,
+  "h": 258,
+  "doc": "character",
+  "k": 0.42,
+  "src": [
+   2125,
+   533,
+   347,
+   615
+  ]
+ },
+ "CHAR_HEAD": {
+  "file": "CHAR_HEAD.webp",
+  "w": 269,
+  "h": 333,
+  "doc": "character",
+  "k": 0.42,
+  "src": [
+   2040,
+   174,
+   640,
+   794
+  ]
+ },
+ "CHAR_WAIST": {
+  "file": "CHAR_WAIST.webp",
+  "w": 249,
+  "h": 195,
+  "doc": "character",
+  "k": 0.42,
+  "src": [
+   2034,
+   1116,
+   592,
+   464
+  ]
+ },
+ "CHAR_LEFT_ARM": {
+  "file": "CHAR_LEFT_ARM.webp",
+  "w": 233,
+  "h": 281,
+  "doc": "character",
+  "k": 0.42,
+  "src": [
+   2358,
+   662,
+   554,
+   670
+  ]
+ },
+ "CHAR_RIGHT_LEG": {
+  "file": "CHAR_RIGHT_LEG.webp",
+  "w": 260,
+  "h": 583,
+  "doc": "character",
+  "k": 0.42,
+  "src": [
+   1732,
+   1455,
+   620,
+   1389
+  ]
+ },
+ "CHAR_LEFT_LEG": {
+  "file": "CHAR_LEFT_LEG.webp",
+  "w": 140,
+  "h": 690,
+  "doc": "character",
+  "k": 0.42,
+  "src": [
+   2317,
+   1307,
+   333,
+   1643
+  ]
+ },
+ "CHAR_SHOOT_ARM": {
+  "file": "CHAR_SHOOT_ARM.webp",
+  "w": 294,
+  "h": 183,
+  "doc": "character",
+  "k": 0.42,
+  "src": [
+   1615,
+   374,
+   701,
+   436
+  ]
+ },
+ "CHAR_BLAST": {
+  "file": "CHAR_BLAST.webp",
+  "w": 82,
+  "h": 68,
+  "doc": "character",
+  "k": 0.42,
+  "src": [
+   1450,
+   326,
+   195,
+   162
+  ]
+ },
+ "CHAR": {
+  "file": "CHAR.webp",
+  "w": 496,
+  "h": 1166,
+  "doc": "character",
+  "k": 0.42,
+  "src": [
+   1732,
+   174,
+   1180,
+   2776
+  ]
+ },
+ "WIN_BIG": {
+  "file": "WIN_BIG.webp",
+  "w": 988,
+  "h": 831,
+  "doc": "win_messages",
+  "k": 0.6,
+  "src": [
+   274,
+   183,
+   1646,
+   1385
+  ]
+ },
+ "WIN_SUPER": {
+  "file": "WIN_SUPER.webp",
+  "w": 1057,
+  "h": 918,
+  "doc": "win_messages",
+  "k": 0.6,
+  "src": [
+   2306,
+   120,
+   1762,
+   1530
+  ]
+ },
+ "WIN_MEGA": {
+  "file": "WIN_MEGA.webp",
+  "w": 1232,
+  "h": 1108,
+  "doc": "win_messages",
+  "k": 0.6,
+  "src": [
+   1115,
+   1480,
+   2053,
+   1846
+  ]
+ },
+ "FS_POPUP": {
+  "file": "FS_POPUP.webp",
+  "w": 826,
+  "h": 1212,
+  "doc": "pop_up_messages",
+  "k": 0.45,
+  "src": [
+   1909,
+   276,
+   1836,
+   2694
+  ]
+ },
+ "TOTAL_WIN": {
+  "file": "TOTAL_WIN.webp",
+  "w": 1411,
+  "h": 1126,
+  "doc": "pop_up_messages",
+  "k": 0.45,
+  "src": [
+   1190,
+   276,
+   3136,
+   2502
+  ]
+ },
+ "TOTAL_WIN_NUMBER": {
+  "file": "TOTAL_WIN_NUMBER.webp",
+  "w": 739,
+  "h": 224,
+  "doc": "pop_up_messages",
+  "k": 0.45,
+  "src": [
+   2001,
+   2431,
+   1643,
+   497
+  ]
+ },
+ "_rigs": {
+  "CHAR": [
+   "CHAR_COAT",
+   "CHAR_RIGHT_ARM",
+   "CHAR_TORSO",
+   "CHAR_JACKET_LEFT",
+   "CHAR_BANDOLIER",
+   "CHAR_HANDKERCHIEF",
+   "CHAR_HEAD",
+   "CHAR_WAIST",
+   "CHAR_LEFT_ARM",
+   "CHAR_RIGHT_LEG",
+   "CHAR_LEFT_LEG"
+  ],
+  "EXP_RED": [
+   "EXP_RED",
+   "EXP_RED_GUN_L",
+   "EXP_RED_GUN_R",
+   "EXP_RED_VS"
+  ],
+  "EXP_ORANGE": [
+   "EXP_ORANGE",
+   "EXP_ORANGE_GUN_L",
+   "EXP_ORANGE_GUN_R",
+   "EXP_ORANGE_VS"
+  ]
+ }
+}

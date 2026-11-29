@@ -1,0 +1,15 @@
+{"doc":"Wild Rose - Main Background.psd","width":7455,"height":3477,"nodes":[
+{"file":"folder_3_copy_2.png","path":"Folder 3 Copy 2","type":"layer","visible":false,"opacity":100,"blend":"NORMAL","x":0,"y":0,"w":7455,"h":3477},
+{"file":"flames.png","path":"Flames","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":2564,"y":30,"w":3392,"h":2063},
+{"file":"items.png","path":"Items","type":"group","visible":true,"opacity":100,"blend":"NORMAL","x":6258,"y":506,"w":823,"h":1859},
+{"file":"items__bottle_table.png","path":"Items/Bottle table","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":6258,"y":1881,"w":226,"h":484},
+{"file":"items__cup_shelf.png","path":"Items/Cup shelf","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":6923,"y":1216,"w":158,"h":189},
+{"file":"items__bottle_shelf.png","path":"Items/Bottle shelf","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":6614,"y":506,"w":166,"h":417},
+{"file":"folder_1_copy.png","path":"Folder 1 Copy","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":0,"y":0,"w":7455,"h":3477},
+{"file":"folder_1.png","path":"Folder 1","type":"group","visible":false,"opacity":100,"blend":"NORMAL","x":0,"y":0,"w":7455,"h":3477},
+{"file":"folder_1__bg_copy.png","path":"Folder 1/BG Copy","type":"layer","visible":false,"opacity":100,"blend":"NORMAL","x":0,"y":0,"w":7455,"h":3477},
+{"file":"folder_1__bg.png","path":"Folder 1/BG","type":"layer","visible":false,"opacity":100,"blend":"NORMAL","x":0,"y":0,"w":7455,"h":3477},
+{"file":"folder_3.png","path":"Folder 3","type":"group","visible":false,"opacity":100,"blend":"NORMAL","x":0,"y":0,"w":7455,"h":3477},
+{"file":"folder_3__layer_1.png","path":"Folder 3/Layer 1","type":"layer","visible":false,"opacity":100,"blend":"NORMAL","x":2543,"y":2,"w":4596,"h":2365},
+{"file":"folder_3__generated_image_december_05_2025_10_37pm_copy.png","path":"Folder 3/Generated Image December 05, 2025 - 10_37PM Copy","type":"layer","visible":false,"opacity":100,"blend":"NORMAL","x":0,"y":0,"w":7455,"h":3477}
+]}

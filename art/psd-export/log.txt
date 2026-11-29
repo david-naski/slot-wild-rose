@@ -1,0 +1,251 @@
+11:08:55 START
+11:08:55 OPEN Wild_Rose_Poster.psd
+11:08:57 DONE wild_rose_poster (0 pngs)
+11:08:57 ALL DONE
+11:09:21 START
+11:09:21 SKIP done wild_rose_poster
+11:09:21 ALL DONE
+11:10:16 START
+11:10:16 OPEN Wild Rose - Bonus Background mobile.psd
+11:10:20   safe_copy
+11:10:22   door_left_copy
+11:10:25   fire_copy
+11:10:27   door_right_copy
+11:10:32   destructed_building_copy
+11:10:41   base_building
+11:10:41 DONE bonus_background_mobile (6 pngs)
+11:10:41 OPEN Wild Rose - Bonus Background.psd
+11:10:45   safe_copy
+11:10:47   door_left_copy
+11:10:49   fire_copy
+11:10:51   door_right_copy
+11:10:55   destructed_building_copy
+11:11:05   base_building_copy
+11:11:05 DONE bonus_background (6 pngs)
+11:11:05 OPEN Wild Rose - Character.psd
+11:11:08   left_leg
+11:11:10   right_leg
+11:11:12   right_leg__shin
+11:11:14   right_leg__upper_leg
+11:11:16   left_arm
+11:11:17   left_arm__hand
+11:11:19   left_arm__forearm
+11:11:21   left_arm__upper_arm
+11:11:22   waist
+11:11:24   head
+11:11:26   head__face_bandana
+11:11:28   head__hat
+11:11:29   head__face
+11:11:31   head__eyes
+11:11:33   head__eyes__eyeballs
+11:11:34   head__eyes__eye_globe
+11:11:36   head__braid
+11:11:38   head__hair_right
+11:11:39   handkerchief
+11:11:41   bandolier
+11:11:43   jacket_left
+11:11:44   torso
+11:11:46   shooting_arm
+11:11:48   shooting_arm__blast
+11:11:50   shooting_arm__hand
+11:11:52   shooting_arm__arm
+11:11:53   right_arm
+11:11:55   right_arm__forearm
+11:11:57   right_arm__uper_arm
+11:12:00   coat
+11:12:01   coat__generated_image_november_28_2025_4_29pm_copy_17
+11:12:03   coat__back
+11:12:03 DONE character (32 pngs)
+11:12:04 OPEN Wild Rose - Coin Sequence.psd
+11:12:07   01
+11:12:09   02
+11:12:11   03
+11:12:13   04
+11:12:15   05
+11:12:16   06
+11:12:18   07
+11:12:20   08
+11:12:22   09
+11:12:24   10
+11:12:26   11
+11:12:28   12
+11:12:28 DONE coin_sequence (12 pngs)
+11:12:28 OPEN Wild Rose - Counter.psd
+11:12:33   counter
+11:12:33 DONE counter (1 pngs)
+11:12:33 OPEN Wild Rose - Logo.psd
+11:12:37   logo_copy
+11:12:37 DONE logo (1 pngs)
+11:12:38 OPEN Wild Rose - Main Background Mobile.psd
+11:12:42   dynamites
+11:12:43   map
+11:12:46   bag
+11:12:47   bottle_floor
+11:12:49   bullet_floor
+11:12:51   glass_shards
+11:12:52   flames
+11:13:00   bg
+11:13:02   folder_3
+11:13:04   folder_3__level_correction_2
+11:13:05   folder_3__hue_saturation_luminosity_1
+11:13:07   folder_3__layer_2
+11:13:08   folder_3__layer_1
+11:13:10   folder_3__folder_1
+11:13:12   folder_3__folder_1__generated_image_december_05_2025_10_43pm_copy_2
+11:13:14   folder_3__folder_1__generated_image_december_05_2025_10_43pm_copy_3
+11:13:16   folder_3__folder_1__generated_image_december_05_2025_10_43pm_copy_4
+11:13:18   folder_3__folder_1__generated_image_december_05_2025_10_43pm_copy_5
+11:13:31   folder_2
+11:13:33   folder_2__layer_3
+11:13:34   folder_2__level_correction_1
+11:13:36   folder_2__hue_saturation_luminosity_1_copy
+11:13:51   folder_2__generated_image_december_05_2025_10_39pm_copy
+11:13:51 DONE main_background_mobile (17 pngs)
+11:13:51 OPEN Wild Rose - Main Background.psd
+11:14:08   folder_3_copy_2
+11:14:10   flames
+11:14:11   items
+11:14:13   items__bottle_table
+11:14:15   items__cup_shelf
+11:14:17   items__bottle_shelf
+11:14:24   folder_1_copy
+11:14:32   folder_1
+11:14:40   folder_1__bg_copy
+11:14:53   folder_1__bg
+11:15:06   folder_3
+11:15:09   folder_3__layer_1
+11:15:10   folder_3__level_correction_3
+11:15:10   folder_3__layer_3
+11:15:12   folder_3__hue_saturation_luminosity_1
+11:15:27   folder_3__generated_image_december_05_2025_10_37pm_copy
+11:15:27 DONE main_background (13 pngs)
+11:15:28 OPEN Wild Rose - Panel.psd
+11:15:31   skull_top
+11:15:33   skull_bottom
+11:15:35   rope
+11:15:37   rope__rope_top
+11:15:38   rope__rope_middle
+11:15:40   rope__rope_bottom
+11:15:42   nail
+11:15:44   horse_shoe
+11:15:49   panel
+11:15:52   panel__frame
+11:15:55   panel__back
+11:15:55 DONE panel (11 pngs)
+11:15:55 OPEN Wild Rose - Pop Up Messages.psd
+11:16:01   won_free_spins
+11:16:03   won_free_spins__text
+11:16:05   won_free_spins__text__free_spins
+11:16:07   won_free_spins__text__10
+11:16:09   won_free_spins__text__glow
+11:16:11   won_free_spins__text__you_won_copy_3
+11:16:13   won_free_spins__text__congratulations_copy
+11:16:17   won_free_spins__scene
+11:16:22   won_free_spins__posters
+11:16:26   total_win
+11:16:29   total_win__10000
+11:16:31   total_win__layer_5_copy
+11:16:32   total_win__you_won
+11:16:36   total_win__character
+11:16:38   total_win__money_2
+11:16:40   total_win__money_1
+11:16:42   total_win__congratulations
+11:16:45   total_win__poster
+11:16:47   layer_2
+11:16:47 DONE pop_up_messages (19 pngs)
+11:16:48 OPEN Wild Rose - Sketches.psd
+11:16:49 DONE sketches (0 pngs)
+11:16:49 OPEN Wild Rose - Symbols.psd
+11:16:52   vs_extended_orange
+11:16:54   vs_extended_orange__digits
+11:16:56   vs_extended_orange__digits_2
+11:16:58   vs_extended_orange__digits_3
+11:17:00   vs_extended_orange__effect
+11:17:02   vs_extended_orange__effect_2
+11:17:04   vs_extended_orange__vs_extended_orange
+11:17:06   vs_extended_orange__vs_extended_orange__bulets
+11:17:07   vs_extended_orange__vs_extended_orange__bulets__layer_1
+11:17:09   vs_extended_orange__vs_extended_orange__bulets__bullets_copy_2
+11:17:11   vs_extended_orange__vs_extended_orange__bulets__bullets_copy
+11:17:13   vs_extended_orange__vs_extended_orange__bulets__bullets
+11:17:14   vs_extended_orange__vs_extended_orange__pistols
+11:17:16   vs_extended_orange__vs_extended_orange__pistols__pistol_right
+11:17:18   vs_extended_orange__vs_extended_orange__pistols__pistol_left
+11:17:20   vs_extended_orange__vs_extended_orange__vs
+11:17:23   vs_extended_orange__vs_extended_orange__scene
+11:17:25   vs_extended_orange__vs_extended_orange__orage_stein
+11:17:27   vs_extended
+11:17:29   vs_extended__gun_right
+11:17:31   vs_extended__gun_left
+11:17:32   vs_extended__vs
+11:17:35   vs_extended__scene
+11:17:37   vs_extended__stein
+11:17:39   vs
+11:17:40   vs__vs
+11:17:42   vs__vs__generated_image_december_01_2025_9_28pm_copy_2
+11:17:44   vs__vs__generated_image_december_01_2025_9_28pm_copy
+11:17:46   vs__stain
+11:17:47   vs__gun_left
+11:17:49   vs__gun_right
+11:17:51   wild
+11:17:53   wild__rose
+11:17:55   wild__poster
+11:17:56   scatter
+11:17:58   money_bag
+11:18:00   bills_stack
+11:18:02   whisky
+11:18:04   sheriff_star
+11:18:05   dynamite
+11:18:07   a
+11:18:09   a__holes
+11:18:10   a__a
+11:18:12   q
+11:18:14   q__holes
+11:18:15   q__q
+11:18:17   k
+11:18:19   k__holes
+11:18:20   k__k
+11:18:22   j
+11:18:24   j__holes
+11:18:26   j__j
+11:18:27   10
+11:18:29   10__holes
+11:18:31   10__10
+11:18:31 DONE symbols (50 pngs)
+11:18:31 OPEN Wild Rose - Win Messages.psd
+11:18:35   mega_win
+11:18:37   mega_win__mega_win
+11:18:39   mega_win__gun_1
+11:18:40   mega_win__gun_2
+11:18:42   mega_win__dollar_sack_1
+11:18:44   mega_win__dollar_sack_2
+11:18:46   mega_win__dollas_bills_2
+11:18:48   mega_win__dollar_bills_1
+11:18:49   mega_win__behind_sack_2
+11:18:51   mega_win__behind_sack_1
+11:18:54   mega_win__character
+11:18:56   mega_win__character__arm
+11:18:57   mega_win__character__braid
+11:18:59   mega_win__character__handkerchief
+11:19:01   mega_win__character__body
+11:19:03   mega_win__character__safe
+11:19:05   super_win
+11:19:07   super_win__super_win
+11:19:09   super_win__gun
+11:19:11   super_win__dollars_1
+11:19:13   super_win__dollars_2
+11:19:14   super_win__envelope
+11:19:17   super_win__character
+11:19:18   super_win__character__blast
+11:19:20   super_win__character__man
+11:19:22   super_win__character__wild_rose
+11:19:25   big_win
+11:19:27   big_win__big_win
+11:19:28   big_win__bills
+11:19:30   big_win__coins
+11:19:32   big_win__letter
+11:19:34   big_win__character
+11:19:36   layer_1
+11:19:36 DONE win_messages (33 pngs)
+11:19:37 SKIP done wild_rose_poster
+11:19:37 ALL DONE

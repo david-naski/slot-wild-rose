@@ -1,0 +1,21 @@
+{"doc":"Wild Rose - Pop Up Messages.psd","width":5504,"height":3072,"nodes":[
+{"file":"won_free_spins.png","path":"Won Free Spins","type":"group","visible":true,"opacity":100,"blend":"NORMAL","x":1909,"y":276,"w":1836,"h":2694},
+{"file":"won_free_spins__text.png","path":"Won Free Spins/Text","type":"group","visible":true,"opacity":100,"blend":"NORMAL","x":1934,"y":381,"w":1772,"h":2589},
+{"file":"won_free_spins__text__free_spins.png","path":"Won Free Spins/Text/Free Spins","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":2636,"y":2495,"w":1060,"h":276},
+{"file":"won_free_spins__text__10.png","path":"Won Free Spins/Text/10","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":2014,"y":2351,"w":1379,"h":497},
+{"file":"won_free_spins__text__glow.png","path":"Won Free Spins/Text/Glow","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":1934,"y":2215,"w":1772,"h":755},
+{"file":"won_free_spins__text__you_won_copy_3.png","path":"Won Free Spins/Text/YOU WON Copy 3","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":2099,"y":1993,"w":1466,"h":334},
+{"file":"won_free_spins__text__congratulations_copy.png","path":"Won Free Spins/Text/CONGRATULATIONS Copy","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":2074,"y":381,"w":1506,"h":228},
+{"file":"won_free_spins__scene.png","path":"Won Free Spins/Scene","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":2085,"y":457,"w":1524,"h":2174},
+{"file":"won_free_spins__posters.png","path":"Won Free Spins/Posters","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":1909,"y":276,"w":1836,"h":2480},
+{"file":"total_win.png","path":"Total Win","type":"group","visible":false,"opacity":100,"blend":"NORMAL","x":1190,"y":276,"w":3136,"h":2774},
+{"file":"total_win__10000.png","path":"Total Win/10000","type":"layer","visible":false,"opacity":100,"blend":"NORMAL","x":2001,"y":2431,"w":1643,"h":497},
+{"file":"total_win__layer_5_copy.png","path":"Total Win/Layer 5 Copy","type":"layer","visible":false,"opacity":100,"blend":"NORMAL","x":1921,"y":2295,"w":1778,"h":755},
+{"file":"total_win__you_won.png","path":"Total Win/YOU WON","type":"layer","visible":false,"opacity":100,"blend":"NORMAL","x":2086,"y":2073,"w":1466,"h":334},
+{"file":"total_win__character.png","path":"Total Win/Character","type":"layer","visible":false,"opacity":100,"blend":"NORMAL","x":1475,"y":629,"w":2332,"h":2149},
+{"file":"total_win__money_2.png","path":"Total Win/Money 2","type":"layer","visible":false,"opacity":100,"blend":"NORMAL","x":3072,"y":582,"w":1254,"h":2031},
+{"file":"total_win__money_1.png","path":"Total Win/Money 1","type":"layer","visible":false,"opacity":100,"blend":"NORMAL","x":1190,"y":508,"w":1392,"h":2065},
+{"file":"total_win__congratulations.png","path":"Total Win/CONGRATULATIONS","type":"layer","visible":false,"opacity":100,"blend":"NORMAL","x":2074,"y":381,"w":1506,"h":228},
+{"file":"total_win__poster.png","path":"Total Win/Poster","type":"layer","visible":false,"opacity":100,"blend":"NORMAL","x":1909,"y":276,"w":1836,"h":2480},
+{"file":"layer_2.png","path":"Layer 2","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":0,"y":0,"w":5504,"h":3072}
+]}

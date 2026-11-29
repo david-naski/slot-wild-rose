@@ -1,0 +1,8 @@
+{"doc":"Wild Rose - Bonus Background mobile.psd","width":3477,"height":7455,"nodes":[
+{"file":"safe_copy.png","path":"Safe Copy","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":2109,"y":5658,"w":1239,"h":1344},
+{"file":"door_left_copy.png","path":"Door left Copy","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":553,"y":4987,"w":721,"h":2079},
+{"file":"fire_copy.png","path":"Fire Copy","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":608,"y":2665,"w":2869,"h":4162},
+{"file":"door_right_copy.png","path":"Door right Copy","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":1548,"y":5249,"w":832,"h":1636},
+{"file":"destructed_building_copy.png","path":"Destructed building Copy","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":0,"y":3424,"w":2605,"h":3461},
+{"file":"base_building.png","path":"Base building","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":0,"y":0,"w":3477,"h":7455}
+]}

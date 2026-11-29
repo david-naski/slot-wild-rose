@@ -1,0 +1,13 @@
+{"doc":"Wild Rose - Panel.psd","width":4299,"height":3036,"nodes":[
+{"file":"skull_top.png","path":"Skull top","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":3079,"y":169,"w":770,"h":738},
+{"file":"skull_bottom.png","path":"Skull bottom","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":1309,"y":2138,"w":1992,"h":870},
+{"file":"rope.png","path":"Rope","type":"group","visible":true,"opacity":100,"blend":"NORMAL","x":1013,"y":404,"w":372,"h":553},
+{"file":"rope__rope_top.png","path":"Rope/Rope top","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":1030,"y":404,"w":355,"h":241},
+{"file":"rope__rope_middle.png","path":"Rope/Rope middle","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":1013,"y":537,"w":342,"h":282},
+{"file":"rope__rope_bottom.png","path":"Rope/Rope bottom","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":1013,"y":618,"w":344,"h":339},
+{"file":"nail.png","path":"Nail","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":3574,"y":666,"w":88,"h":89},
+{"file":"horse_shoe.png","path":"Horse shoe","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":3405,"y":607,"w":354,"h":377},
+{"file":"panel.png","path":"Panel","type":"group","visible":true,"opacity":100,"blend":"NORMAL","x":1062,"y":85,"w":2584,"h":2471},
+{"file":"panel__frame.png","path":"Panel/Frame","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":1062,"y":85,"w":2584,"h":2471},
+{"file":"panel__back.png","path":"Panel/Back","type":"layer","visible":true,"opacity":100,"blend":"NORMAL","x":1392,"y":560,"w":1946,"h":1902}
+]}
