@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Wild Rose \u2014 5x5 / 15-line wild-west video slot client (Pixi v8 + gsap, PSD art with code animations): expanding duel wilds with reel counters, extra wilds, 10 sticky free spins, ante bet, three buys. Server-authoritative against the wild-rose engine (single-call).",
+  "description": "Wild Rose — 5x5 / 15-line wild-west video slot client (Pixi v8 + gsap, PSD art with code animations): expanding duel wilds settled by a multiplier shootout, extra wilds, 10 sticky free spins, ante bet, three buys. Server-authoritative against the wild-rose engine (single-call).",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
@@ -24,10 +24,13 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",
+    "@semantic-release/changelog": "^6.0.3",
+    "@semantic-release/git": "^10.0.1",
     "@types/node": "^24.10.1",
     "eslint": "^9.39.1",
     "globals": "^16.5.0",
     "playwright-core": "^1.64.1",
+    "semantic-release": "^25.0.9",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.48.0",
     "vite": "^7.3.1"
