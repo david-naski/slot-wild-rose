@@ -17,7 +17,7 @@
     "art:theme": "python scripts/art/build_theme.py"
   },
   "dependencies": {
-    "@naskistudios/slot-kit": "github:david-naski/slot-kit#semver:^0.2.1",
+    "@naskistudios/slot-kit": "github:david-naski/slot-kit#semver:^0.2.2",
     "@pixi/sound": "^6.0.1",
     "gsap": "^3.13.0",
     "pixi.js": "^8.18.1"
