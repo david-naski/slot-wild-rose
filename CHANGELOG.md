@@ -1,5 +1,12 @@
 # Changelog
 
+# [1.3.0](https://github.com/david-naski/slot-wild-rose/compare/v1.2.0...v1.3.0) (2026-12-09)
+
+
+### Features
+
+* shared themed UI from slot-kit 0.5 ([5931c3f](https://github.com/david-naski/slot-wild-rose/commit/5931c3ff08b98b7d1ab61ad9552d7a18c8a118d5))
+
 # [1.2.0](https://github.com/david-naski/slot-wild-rose/compare/v1.1.0...v1.2.0) (2026-11-29)
 
 

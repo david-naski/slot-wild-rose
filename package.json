@@ -1,7 +1,7 @@
 {
   "name": "slot-wild-rose",
   "private": true,
-  "version": "1.2.0",
+  "version": "1.3.0",
   "type": "module",
   "description": "Wild Rose — 5x5 / 15-line wild-west video slot client (Pixi v8 + gsap, PSD art with code animations): expanding duel wilds settled by a multiplier shootout, extra wilds, 10 sticky free spins, ante bet, three buys. Server-authoritative against the wild-rose engine (single-call).",
   "scripts": {
