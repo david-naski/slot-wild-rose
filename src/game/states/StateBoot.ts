@@ -11,9 +11,17 @@ import { S } from "../StateMachine";
 import type GameContext from "../GameContext";
 import { GameState } from "../../server/types";
 import { setCurrency } from "../../util/format";
-import { MUSIC } from "../../audio/sounds";
+import { MUSIC } from "../../resources/sounds";
 import { setPaylines } from "../../panel/PaylineView";
-import { BUYS, REELS, ROWS, buyMode, randomFillerType } from "../../features/game";
+import { BUYS, REELS, ROWS, buyMode, randomFillerType, type BuyKey } from "../../features/game";
+import type { Texture } from "pixi.js";
+import { theme } from "../../resources/assets";
+
+const BUY_CARD: Record<BuyKey, { tint: number; image: () => Texture }> = {
+  FS_3SC: { tint: 0xe0a020, image: () => theme("SC") },
+  FS_POWER: { tint: 0xff7a1a, image: () => theme("EXP_ORANGE_VS") },
+  POWER_SPIN: { tint: 0xd8322a, image: () => theme("WE") },
+};
 
 export default class StateBoot implements State {
   private exited = false;
@@ -57,7 +65,7 @@ export default class StateBoot implements State {
       ctx.bets,
       ctx.bet,
       Object.keys(data.rigData ?? {}),
-      BUYS.map((b) => ({ label: `${b.title} ${b.cost}x`, value: buyMode(b.key) })),
+      BUYS.map((b) => ({ value: buyMode(b.key), label: b.title, blurb: b.blurb, cost: b.cost, ...BUY_CARD[b.key] })),
     );
     ctx.setWin(0);
     ctx.updateUI();

@@ -14,7 +14,7 @@
  */
 import * as PIXI from "pixi.js";
 import gsap from "gsap";
-import { FONTS, glowTexture, goldStyle, partOffset, theme, themeEntry } from "../assets/assets";
+import { FONTS, glowTexture, goldStyle, partOffset, theme, themeEntry } from "../resources/assets";
 import { fmtPlain } from "../util/format";
 import type { Layout } from "../util/Layout";
 import { coinFrames } from "./WinPresenter";

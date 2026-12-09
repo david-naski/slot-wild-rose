@@ -16,7 +16,7 @@
  */
 import * as PIXI from "pixi.js";
 import gsap from "gsap";
-import { glowTexture, theme } from "../assets/assets";
+import { glowTexture, theme } from "../resources/assets";
 import { COVERED, SCATTER_SYMBOL, SEED_ART, WILD_SYMBOL } from "../features/game";
 
 /** One reel cell, in panel units (the frame's window is square: 5 x 5 square cells). */

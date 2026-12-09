@@ -8,7 +8,7 @@
  */
 import * as PIXI from "pixi.js";
 import gsap from "gsap";
-import { glowTexture, partOffset, theme } from "../assets/assets";
+import { glowTexture, partOffset, theme } from "../resources/assets";
 import type { Layout } from "../util/Layout";
 
 const PARTICLES = 22;

@@ -12,9 +12,9 @@
  */
 import * as PIXI from "pixi.js";
 import gsap from "gsap";
-import { FONTS } from "../assets/assets";
-import { audio, type SoundHandle } from "../audio/AudioManager";
-import { SFX } from "../audio/sounds";
+import { FONTS } from "../resources/assets";
+import { audio, type SoundHandle } from "../resources/AudioManager";
+import { SFX } from "../resources/sounds";
 import { PAY_SYMBOLS, REELS, ROWS, SCATTER_SYMBOL, SEED_ART, WILD_SYMBOL, COVERED, randomFillerType } from "../features/game";
 import { buildReelFrame } from "./ReelFrame";
 import { paylineIndex, type Coordinate, type LineWin } from "../server/types";

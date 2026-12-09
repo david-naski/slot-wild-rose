@@ -18,7 +18,7 @@
 import type { State } from "../StateMachine";
 import { S } from "../StateMachine";
 import type GameContext from "../GameContext";
-import { SFX } from "../../audio/sounds";
+import { SFX } from "../../resources/sounds";
 import { wait } from "../../util/timing";
 import { heldReels, playExpansions, playExtraWilds } from "../spinPresentation";
 

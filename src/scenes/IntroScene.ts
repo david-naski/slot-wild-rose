@@ -6,7 +6,7 @@
  */
 import * as PIXI from "pixi.js";
 import gsap from "gsap";
-import { FONTS, theme } from "../assets/assets";
+import { FONTS, theme } from "../resources/assets";
 import { FREE_SPINS } from "../features/game";
 import type { Layout } from "../util/Layout";
 import LogoView from "../views/LogoView";

@@ -6,7 +6,7 @@
  */
 import * as PIXI from "pixi.js";
 import gsap from "gsap";
-import { glowTexture, theme } from "../assets/assets";
+import { glowTexture, theme } from "../resources/assets";
 import { Pool } from "../util/Pool";
 
 export type TrailColor = "red" | "blue" | "green" | "gold" | "white";

@@ -3,7 +3,7 @@
  * immediately, the /spin request races the animation. → Stopping.
  *
  * The request mode rides the engine's `rig` field: a one-shot from Idle (a
- * buy or a dev rig), else "bet" while the Ante Bet toggle is on. The
+ * buy or a dev rig), else "bet" while the Bonus Bet toggle is on. The
  * debit matches what the engine will charge for that mode.
  *
  * The answer is the WHOLE round (base spin + any free spins); the following states

@@ -21,7 +21,7 @@
  */
 import * as PIXI from "pixi.js";
 import gsap from "gsap";
-import { glowTexture, goldStyle, partOffset, theme } from "../assets/assets";
+import { glowTexture, goldStyle, partOffset, theme } from "../resources/assets";
 import { decoyMultiplier, multLabel } from "../features/game";
 
 export type ExpandedVariant = "RED" | "ORANGE";

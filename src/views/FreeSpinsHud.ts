@@ -5,7 +5,7 @@
  */
 import * as PIXI from "pixi.js";
 import gsap from "gsap";
-import { FONTS, goldStyle, theme } from "../assets/assets";
+import { FONTS, goldStyle, theme } from "../resources/assets";
 
 const W = 520;
 

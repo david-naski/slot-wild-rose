@@ -1,0 +1,127 @@
+{
+  "src": [
+    "audioSprite.mp3"
+  ],
+  "sprite": {
+    "anticipation": [
+      0,
+      10460
+    ],
+    "buttonClick": [
+      10750,
+      210
+    ],
+    "coinLoop": [
+      11250,
+      5020
+    ],
+    "collectBonus": [
+      16750,
+      2630
+    ],
+    "crowdChantingLoop": [
+      19750,
+      4060
+    ],
+    "freeSpinCounterDecrease": [
+      24250,
+      2760
+    ],
+    "freeSpinPopup": [
+      27500,
+      4200
+    ],
+    "lionBattle": [
+      32000,
+      3770
+    ],
+    "musicBonus": [
+      36250,
+      54880
+    ],
+    "musicMain": [
+      91500,
+      282970
+    ],
+    "payLine": [
+      374750,
+      840
+    ],
+    "randomWildMovement": [
+      376000,
+      1330
+    ],
+    "reelSpinLoop": [
+      377750,
+      2270
+    ],
+    "reelStop": [
+      380500,
+      530
+    ],
+    "startGame": [
+      381500,
+      5760
+    ],
+    "swordBattle": [
+      387750,
+      4020
+    ],
+    "swordHit": [
+      392250,
+      1740
+    ],
+    "totalWin": [
+      394250,
+      6540
+    ],
+    "upgradeTheMultiplier": [
+      401250,
+      4720
+    ],
+    "wildBonus": [
+      406250,
+      3150
+    ],
+    "win5MoreSpins": [
+      409750,
+      4720
+    ],
+    "winBig": [
+      414750,
+      10980
+    ],
+    "winBigEnd": [
+      426000,
+      3350
+    ],
+    "winMega": [
+      429750,
+      22980
+    ],
+    "winMegaEnd": [
+      453000,
+      3540
+    ],
+    "winNormal": [
+      457000,
+      3770
+    ],
+    "winNormalEnd": [
+      461250,
+      1990
+    ],
+    "winSmall": [
+      463500,
+      1960
+    ],
+    "winSuper": [
+      465750,
+      15020
+    ],
+    "winSuperEnd": [
+      481250,
+      3350
+    ]
+  }
+}

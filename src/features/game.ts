@@ -16,7 +16,7 @@
  *   FREE SPINS      3+ bank scatters = 10 free spins. Expanded reels are
  *                   STICKY for the rest of the round; a bigger new multiplier
  *                   lifts every held reel to it.
- *   ANTE BET        1.5x the bet (the kit's "GOLDEN BET" toggle).
+ *   BONUS BET       1.5x the bet.
  *   BUYS            Free Spins 100x · Power Free Spins 200x · Power Spin 100x.
  *
  * Wire protocol: single call. One /spin = the whole round in `bocSubSpins`.
@@ -76,7 +76,7 @@ export function randomFillerType(): string {
 // ── config mirrors (/init does not carry these) ──────────────────────────────
 export const FREE_SPINS = 10;
 /** Engine price of mode "bet". */
-export const ANTE_BET_COST = 1.5;
+export const BONUS_BET_COST = 1.5;
 export const MAX_WIN_MULTIPLIER = 20000;
 /** config.json rtp_config.static_rtps["960"].main.rtp. Display only. */
 export const THEORETICAL_RTP = 0.966;
@@ -95,7 +95,7 @@ export const BUYS: readonly BuyMeta[] = [
 ];
 
 // ── request modes (sent in the `rig` field of /spin) ─────────────────────────
-export const MODE_ANTE = "bet";
+export const MODE_BONUS_BET = "bet";
 export function buyMode(key: BuyKey): string {
   return `buy:${key}`;
 }
@@ -107,7 +107,7 @@ export function buyOf(mode: string | null): BuyMeta | null {
 export function costOfMode(mode: string | null): number {
   const buy = buyOf(mode);
   if (buy) return buy.cost;
-  if (mode === MODE_ANTE) return ANTE_BET_COST;
+  if (mode === MODE_BONUS_BET) return BONUS_BET_COST;
   return 1;
 }
 

@@ -10,9 +10,9 @@
  */
 import * as PIXI from "pixi.js";
 import gsap from "gsap";
-import { audio } from "../audio/AudioManager";
-import { SFX } from "../audio/sounds";
-import { glowTexture, partOffset, rigParts, theme, themeEntry } from "../assets/assets";
+import { audio } from "../resources/AudioManager";
+import { SFX } from "../resources/sounds";
+import { glowTexture, partOffset, rigParts, theme, themeEntry } from "../resources/assets";
 
 /** Part → its pivot as a share of its own sprite (where it bends). */
 const PIVOT: Record<string, [number, number]> = {

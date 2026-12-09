@@ -7,7 +7,7 @@
 import type { State } from "../StateMachine";
 import { S } from "../StateMachine";
 import type GameContext from "../GameContext";
-import { SFX } from "../../audio/sounds";
+import { SFX } from "../../resources/sounds";
 import TapWait from "./TapWait";
 
 const AUTO_CONTINUE_S = 3;

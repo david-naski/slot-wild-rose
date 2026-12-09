@@ -73,7 +73,7 @@ export async function loadLoadingAssets(): Promise<void> {
 export async function loadGameAssets(onProgress?: (p: number) => void): Promise<void> {
   if (gameLoaded) return;
   const entries: { alias: string; src: string }[] = [
-    { alias: SHEETS.ui, src: `${BASE}textures/uiAtlas.json` },
+    { alias: SHEETS.ui, src: `${BASE}atlas/ui.json` },
     { alias: FONTS.win, src: `${BASE}fonts/winFont.xml` },
   ];
   for (const [name, e] of Object.entries(manifest)) {

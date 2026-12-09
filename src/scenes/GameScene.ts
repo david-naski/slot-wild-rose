@@ -4,7 +4,7 @@
  * gameplay: the flow lives entirely in `game/states/*`.
  *
  * The only listeners it owns are the state-independent ones: the turbo
- * toggle, the rules page and the layout.
+ * toggle, the info popup and the layout.
  *
  *   Boot → Idle ─► Spinning ─► Stopping ─► Expand ─► Win ─► Scatters ─► RoundEnd ─► Idle
  *                                                                        │ round has free spins
@@ -12,7 +12,7 @@
  */
 import * as PIXI from "pixi.js";
 import { Connector } from "../server/Connector";
-import { audio } from "../audio/AudioManager";
+import { audio } from "../resources/AudioManager";
 import type { Layout } from "../util/Layout";
 import { THEORETICAL_RTP } from "../features/game";
 import PanelView, { PANEL_H, PANEL_W } from "../panel/PanelView";
@@ -25,10 +25,10 @@ import FxLayer from "../views/FxLayer";
 import WinPresenter from "../views/WinPresenter";
 import { FreeSpinsIntroView, TotalWinView } from "../views/BonusPopups";
 import UIView from "../ui/UIView";
-import InfoPopup from "../ui/InfoPopup";
+import { InfoPopup } from "@naskistudios/slot-kit";
 import { ReplayBanner, buildHistoryPage, buildInfoFrame, buildMessagePage, type InfoTab } from "../ui/HistoryView";
 import { groupRounds, type HistoryRound } from "../server/history";
-import { buildGameRules, extractRulesImages } from "../ui/GameRules";
+import { buildFeaturesPage, buildPaytablePage, buildRulesPage, extractRulesImages } from "../ui/GameRules";
 import { S, StateMachine } from "../game/StateMachine";
 import GameContext from "../game/GameContext";
 import StateBoot from "../game/states/StateBoot";
@@ -73,7 +73,7 @@ export default class GameScene implements Scene {
     const winPresenter = new WinPresenter();
     const fsIntro = new FreeSpinsIntroView();
     const totalWin = new TotalWinView();
-    const ui = new UIView({ cheatsEnabled });
+    const ui = new UIView({ cheatsEnabled, buy: { subtitle: "CHOOSE YOUR SHOWDOWN" } });
     this.view.addChild(background, rose, panel, logo, hud, fx, winPresenter, fsIntro, totalWin, ui);
 
     const connector = new Connector();
@@ -91,11 +91,11 @@ export default class GameScene implements Scene {
     fsm.register(S.FreeSpinsPlay, new StateFreeSpinsPlay(ctx));
     fsm.register(S.FreeSpinsOutro, new StateFreeSpinsOutro(ctx));
 
-    // Global, state-independent wiring: settings toggles and the rules page.
+    // Global, state-independent wiring: settings toggles and the info popup.
     ui.on("turboChanged", (on: boolean) => {
       ctx.turbo = on;
     });
-    ui.on("info", () => void this.openInfo("rules"));
+    ui.on("info", () => void this.openInfo("paytable"));
     ctx.onReplayEnded = () => this.replayBanner.hide();
 
     // Automation hook (headless smoke tests, debugging): dev builds, or ?cheats=1.
@@ -159,15 +159,17 @@ export default class GameScene implements Scene {
     ui.layout(l);
   }
 
-  /** The info popup: the rules page or the round history, switched by its tab row. */
+  /** The info popup: Paytable / Features / Rules / History, switched by its tab row. */
   private async openInfo(tab: InfoTab): Promise<void> {
     const ctx = this.ctx;
     const init = ctx.initData;
     if (!init) return;
-    const show = (page: HTMLElement): void => this.infoPopup.show(buildInfoFrame(tab, page, (t) => void this.openInfo(t)));
-    if (tab === "rules") {
+    const show = (page: HTMLElement): void =>
+      this.infoPopup.show(buildInfoFrame(tab, page, (t) => void this.openInfo(t), () => this.infoPopup.hide()));
+    if (tab !== "history") {
       this.rulesImages ??= await extractRulesImages(this.app.renderer);
-      show(buildGameRules({ init, bet: ctx.bet, images: this.rulesImages, rtpPercent: THEORETICAL_RTP * 100 }));
+      const opts = { init, bet: ctx.bet, images: this.rulesImages, rtpPercent: THEORETICAL_RTP * 100 };
+      show(tab === "paytable" ? buildPaytablePage(opts) : tab === "features" ? buildFeaturesPage(opts) : buildRulesPage(opts));
       return;
     }
     show(buildMessagePage("Loading…"));

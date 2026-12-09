@@ -4,11 +4,11 @@
  *
  * Single-call engine: every stored /spin row is a whole round (free spins are
  * played inside its row), so a row is a round and only its price tells a plain
- * spin from an Ante Bet or a buy. (Free Spins and Power Spin both cost 100x:
- * a replay of either is requested as the stored answer anyway.)
+ * spin from a Bonus Bet or a buy. Free Spins and Power Spin both cost 100x and
+ * the row cannot tell them apart, so both read "Buy 100x" (a replay plays the stored answer anyway).
  */
 import { groupRows, near, priceOf, type HistoryRound, type HistoryRow, type RoundDetail as KitRoundDetail } from "@naskistudios/slot-kit";
-import { ANTE_BET_COST, BUYS, MODE_ANTE, buyMode } from "../features/game";
+import { BONUS_BET_COST, BUYS, MODE_BONUS_BET, buyMode } from "../features/game";
 import type { SpinResponse } from "./types";
 
 export type { HistoryPage, HistoryRound, HistoryRow } from "@naskistudios/slot-kit";
@@ -21,17 +21,17 @@ export function groupRounds(rows: HistoryRow[]): HistoryRound[] {
     open: (row) => {
       const price = priceOf(row);
       const buy = BUYS.find((b) => near(price, row.bet * b.cost));
-      const ante = near(price, row.bet * ANTE_BET_COST);
+      const bonusBet = near(price, row.bet * BONUS_BET_COST);
       return {
         ids: [],
         createdAt: row.createdAt,
         bet: row.bet,
         price,
         win: row.roundWin,
-        mode: buy ? buyMode(buy.key) : ante ? MODE_ANTE : null,
+        mode: buy ? buyMode(buy.key) : bonusBet ? MODE_BONUS_BET : null,
         hasBonus: false,
         complete: true,
-        kind: buy ? (buy.cost === 100 ? "Buy (100x)" : buy.title) : ante ? "Ante Bet" : "Spin",
+        kind: buy ? (buy.cost === 100 ? "Buy 100x" : buy.title) : bonusBet ? "Bonus Bet" : "Spin",
       };
     },
     extend: () => undefined,

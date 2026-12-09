@@ -3,7 +3,7 @@
  * and the audio load. Draws only what the small "loading" bundle carries.
  */
 import * as PIXI from "pixi.js";
-import { FONTS, theme } from "../assets/assets";
+import { FONTS, theme } from "../resources/assets";
 import type { Layout } from "../util/Layout";
 import type { Scene } from "./Scene";
 

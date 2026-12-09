@@ -6,7 +6,7 @@
  */
 import { S } from "../StateMachine";
 import RoundState from "./RoundState";
-import { SFX } from "../../audio/sounds";
+import { SFX } from "../../resources/sounds";
 import { SCATTER_SYMBOL } from "../../features/game";
 import type { Coordinate } from "../../server/types";
 

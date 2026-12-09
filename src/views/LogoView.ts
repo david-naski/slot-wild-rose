@@ -5,7 +5,7 @@
  */
 import * as PIXI from "pixi.js";
 import gsap from "gsap";
-import { glowTexture, theme } from "../assets/assets";
+import { glowTexture, theme } from "../resources/assets";
 
 export default class LogoView extends PIXI.Container {
   private readonly float = new PIXI.Container();

@@ -6,18 +6,20 @@
   "description": "Wild Rose — 5x5 / 15-line wild-west video slot client (Pixi v8 + gsap, PSD art with code animations): expanding duel wilds settled by a multiplier shootout, extra wilds, 10 sticky free spins, ante bet, three buys. Server-authoritative against the wild-rose engine (single-call).",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "npm run atlas && tsc -b && vite build",
     "preview": "vite preview",
     "lint": "eslint .",
     "typecheck": "tsc -b",
     "verify:engine": "node scripts/verify-engine.mjs",
+    "audio": "node scripts/build-audio.mjs",
+    "atlas": "node scripts/build-atlas.mjs",
     "deploy": "npm run build && npx firebase-tools deploy --only hosting",
     "preview:build": "bash scripts/preview/build-client.sh",
     "preview:serve": "node scripts/preview/server.mjs .preview/site",
     "art:theme": "python scripts/art/build_theme.py"
   },
   "dependencies": {
-    "@naskistudios/slot-kit": "github:david-naski/slot-kit#semver:^0.4.0",
+    "@naskistudios/slot-kit": "github:david-naski/slot-kit#semver:^0.5.1",
     "@pixi/sound": "^6.0.1",
     "gsap": "^3.13.0",
     "pixi.js": "^8.18.1"
@@ -28,9 +30,11 @@
     "@semantic-release/git": "^10.0.1",
     "@types/node": "^24.10.1",
     "eslint": "^9.39.1",
+    "ffmpeg-static": "^5.3.0",
     "globals": "^16.5.0",
     "playwright-core": "^1.64.1",
     "semantic-release": "^25.0.9",
+    "sharp": "^0.35.6",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.48.0",
     "vite": "^7.3.1"

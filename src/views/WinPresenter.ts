@@ -18,9 +18,9 @@
  */
 import * as PIXI from "pixi.js";
 import gsap from "gsap";
-import { goldStyle, theme } from "../assets/assets";
-import { audio, type SoundHandle } from "../audio/AudioManager";
-import { SFX } from "../audio/sounds";
+import { goldStyle, theme } from "../resources/assets";
+import { audio, type SoundHandle } from "../resources/AudioManager";
+import { SFX } from "../resources/sounds";
 import { fmtPlain } from "../util/format";
 import type { Layout } from "../util/Layout";
 import { wait } from "../util/timing";

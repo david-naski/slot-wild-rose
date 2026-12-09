@@ -12,7 +12,7 @@
  * Both are centred on the grid centre.
  */
 import * as PIXI from "pixi.js";
-import { theme, themeEntry } from "../assets/assets";
+import { theme, themeEntry } from "../resources/assets";
 import { REELS, ROWS } from "../features/game";
 
 /** The frame art's window overlaps the grid by this much on each side (hides the wall's edge). */

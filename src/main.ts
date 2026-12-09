@@ -10,9 +10,9 @@
  */
 import * as PIXI from "pixi.js";
 import { configureKit, loadAndConnect } from "@naskistudios/slot-kit";
-import { FONTS, loadGameAssets, loadLoadingAssets, tex } from "./assets/assets";
-import { audio } from "./audio/AudioManager";
-import { GAME_SOUNDS, LOADING_SOUNDS, SFX } from "./audio/sounds";
+import { FONTS, loadGameAssets, loadLoadingAssets, tex } from "./resources/assets";
+import { audio } from "./resources/AudioManager";
+import { SFX, SPRITE_JSON, SPRITE_SOUNDS } from "./resources/sounds";
 import { MAX_WIN_MULTIPLIER } from "./features/game";
 import { computeLayout, pushLayout } from "./util/Layout";
 import { showScene } from "./scenes/Scene";
@@ -23,7 +23,25 @@ import { Connector } from "./server/Connector";
 
 async function boot(): Promise<void> {
   // the shared kit draws its control bar with this game's fonts, UI sheet and sounds
-  configureKit({ fonts: FONTS, tex, sfx: { buttonClick: SFX.buttonClick }, audioBase: `${import.meta.env.BASE_URL}assets/audio/` });
+  configureKit({
+    fonts: FONTS,
+    tex,
+    sfx: { buttonClick: SFX.buttonClick },
+    audioBase: `${import.meta.env.BASE_URL}assets/audio/`,
+    // dark saloon wood with brass rims, as the reel frame and the counter boards
+    theme: {
+      rim: [0xffe3a0, 0xc98a34, 0x6e3e12],
+      body: [0x5a3419, 0x1c0e06],
+      bodyGlow: 0x7e4b22,
+      dim: [0x2a1608, 0x050200],
+      title: 0xffc94a,
+      text: 0xf6e8d2,
+      muted: 0xcdb394,
+      ink: 0x2a1206,
+      fade: 0x0e0603,
+      badge: { spin: 0x5c4634, bonusBet: 0xf2701f, bonus: 0xb8312a, buy: 0xd89a1e },
+    },
+  });
   const stageEl = document.getElementById("game-stage")!;
   const app = new PIXI.Application();
   await app.init({
@@ -52,14 +70,14 @@ async function boot(): Promise<void> {
   // ── Loading + engine connection (slot-kit loadAndConnect): the loading scene's own small
   // bundle first, then the game bundle, the sounds AND /init behind the bar. The intro only
   // shows once the game is connected and knows its panel; a failed /init stays on this screen.
-  await Promise.all([loadLoadingAssets(), audio.load(LOADING_SOUNDS)]);
+  await loadLoadingAssets();
   await loadAndConnect({
     stage: app.stage,
     loading: new LoadingScene(),
     connector: new Connector(),
     parts: [
       { weight: 3, load: (p) => loadGameAssets(p) },
-      { weight: 1, load: (p) => audio.load(GAME_SOUNDS, p) },
+      { weight: 1, load: async (p) => audio.load(await audio.loadSprite(SPRITE_JSON, SPRITE_SOUNDS), p) },
     ],
   });
 

@@ -16,9 +16,9 @@ import { S } from "./StateMachine";
 import type { Connector } from "../server/Connector";
 import type { BaseSubResult, FreeSpinsSubResult, InitResponse, SpinResponse } from "../server/types";
 import { GameState } from "../server/types";
-import type { AudioManager } from "../audio/AudioManager";
-import { MUSIC } from "../audio/sounds";
-import { ANTE_BET_COST, BUYS, MODE_ANTE, costOfMode } from "../features/game";
+import type { AudioManager } from "../resources/AudioManager";
+import { MUSIC } from "../resources/sounds";
+import { BONUS_BET_COST, BUYS, MODE_BONUS_BET, costOfMode } from "../features/game";
 import { fmt } from "../util/format";
 import type PanelView from "../panel/PanelView";
 import type UIView from "../ui/UIView";
@@ -89,7 +89,7 @@ export default class GameContext {
   autoplay: Autoplay = { armed: 0, remaining: 0, active: false };
   /** Turbo toggle: every spin quick-stops from its start. */
   turbo = false;
-  /** Ante Bet toggle (the kit's "GOLDEN BET" button): base spins are requested in mode "bet" and cost 1.5x. */
+  /** Bonus Bet toggle: base spins are requested in mode "bet" and cost 1.5x. */
   goldenBet = false;
   /** One-shot request mode for the NEXT spin (a rig key or a buy); consumed by StateSpinning. */
   mode: string | null = null;
@@ -121,7 +121,7 @@ export default class GameContext {
 
   /** The mode the next base spin will be requested with, WITHOUT consuming the one-shot. */
   get nextMode(): string | null {
-    return this.mode ?? (this.goldenBet ? MODE_ANTE : null);
+    return this.mode ?? (this.goldenBet ? MODE_BONUS_BET : null);
   }
 
   /** What a round in `mode` costs at the current bet (display debit + affordability check). */
@@ -144,7 +144,7 @@ export default class GameContext {
   updateUI(): void {
     this.ui.setBalance(this.displayBalance);
     this.ui.setBet(this.bet);
-    this.ui.setCosts(ANTE_BET_COST * this.bet, BUYS[0].cost * this.bet);
+    this.ui.setCosts(BONUS_BET_COST * this.bet, BUYS[0].cost * this.bet);
     this.ui.setGoldenBet(this.goldenBet);
   }
 
