@@ -93,6 +93,11 @@ export default class GameContext {
   goldenBet = false;
   /** One-shot request mode for the NEXT spin (a rig key or a buy); consumed by StateSpinning. */
   mode: string | null = null;
+  /**
+   * The bought feature (a buy card's mode) that every spin plays while slot-kit settings `resetFeature` is false:
+   * picked in the Bonus Buy popup, kept until the player turns it off on the spin button's tag or picks another one.
+   */
+  activeFeature: string | null = null;
 
   /** The logo shows in the base game where the layout has room for it. */
   logoAllowed = true;
@@ -113,6 +118,10 @@ export default class GameContext {
     this.fsIntro = deps.fsIntro;
     this.totalWin = deps.totalWin;
     this.ui = deps.ui;
+    this.ui.on("featureCancelled", () => {
+      this.activeFeature = null;
+      this.updateUI();
+    });
     this.connector = deps.connector;
     this.audio = deps.audio;
   }
@@ -121,7 +130,7 @@ export default class GameContext {
 
   /** The mode the next base spin will be requested with, WITHOUT consuming the one-shot. */
   get nextMode(): string | null {
-    return this.mode ?? (this.goldenBet ? MODE_BONUS_BET : null);
+    return this.mode ?? this.activeFeature ?? (this.goldenBet ? MODE_BONUS_BET : null);
   }
 
   /** What a round in `mode` costs at the current bet (display debit + affordability check). */
@@ -146,6 +155,7 @@ export default class GameContext {
     this.ui.setBet(this.bet);
     this.ui.setCosts(BONUS_BET_COST * this.bet, BUYS[0].cost * this.bet);
     this.ui.setGoldenBet(this.goldenBet);
+    this.ui.setActiveFeature(this.activeFeature, this.activeFeature ? this.costOf(this.activeFeature) : 0);
   }
 
   /** Show a win amount on the UI bar (0 clears it). */
@@ -163,7 +173,7 @@ export default class GameContext {
   // ── replay of a past round ───────────────────────────────────────────────
 
   /** What the live game looked like before a replay took over the display; null when not replaying. */
-  private replaySaved: { balance: number; bet: number; goldenBet: boolean; serverState: string } | null = null;
+  private replaySaved: { balance: number; bet: number; goldenBet: boolean; activeFeature: string | null; serverState: string } | null = null;
 
   get replaying(): boolean {
     return this.replaySaved !== null;
@@ -177,9 +187,10 @@ export default class GameContext {
   startReplay(responses: SpinResponse[], bet: number, mode: string | null): void {
     if (this.replaySaved || !responses.length) return;
     this.cancelAutoplay();
-    this.replaySaved = { balance: this.displayBalance, bet: this.bet, goldenBet: this.goldenBet, serverState: this.serverState };
+    this.replaySaved = { balance: this.displayBalance, bet: this.bet, goldenBet: this.goldenBet, activeFeature: this.activeFeature, serverState: this.serverState };
     this.bet = bet;
     this.goldenBet = false;
+    this.activeFeature = null;
     this.displayBalance = responses[0].balance - responses[0].roundWin + costOfMode(mode) * bet; // balance before that round
     this.connector.beginReplay(responses);
     this.mode = mode;
@@ -195,6 +206,7 @@ export default class GameContext {
     this.displayBalance = saved.balance;
     this.bet = saved.bet;
     this.goldenBet = saved.goldenBet;
+    this.activeFeature = saved.activeFeature;
     this.serverState = saved.serverState;
     this.panel.stopWinLoop();
     this.setWin(0);

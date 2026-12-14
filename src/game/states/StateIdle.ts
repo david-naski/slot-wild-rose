@@ -6,6 +6,7 @@
  * short beat.
  */
 import gsap from "gsap";
+import { SETTINGS } from "@naskistudios/slot-kit";
 import type { State } from "../StateMachine";
 import { S } from "../StateMachine";
 import type GameContext from "../GameContext";
@@ -49,9 +50,23 @@ export default class StateIdle implements State {
     this.ctx.ui.setAutoplayCount(count === 0 ? null : count);
   };
 
-  /** A Bonus Buy or a dev rig: a one-shot mode for the next spin. */
+  /** A dev rig: a one-shot mode for the next spin. */
   private onOneShot = (mode: string): void => {
     this.start(mode);
+  };
+
+  /**
+   * A Bonus Buy, confirmed: it plays now. With slot-kit settings `resetFeature` false (the default) it stays selected
+   * and every later spin plays it too, at its real price, until it is turned off; with `resetFeature` true it plays once.
+   */
+  private onBuy = (mode: string): void => {
+    if (SETTINGS.resetFeature) {
+      this.start(mode);
+      return;
+    }
+    this.ctx.activeFeature = mode;
+    this.ctx.updateUI();
+    this.start(null);
   };
 
   constructor(private ctx: GameContext) {}
@@ -87,7 +102,7 @@ export default class StateIdle implements State {
     ctx.ui.on("goldenBetChanged", this.onGoldenBet);
     ctx.ui.on("autoplayArmed", this.onAutoplayArmed);
     ctx.ui.on("cheatSelected", this.onOneShot);
-    ctx.ui.on("buySelected", this.onOneShot);
+    ctx.ui.on("buySelected", this.onBuy);
 
     const ap = ctx.autoplay;
     if (ap.active) {
@@ -117,6 +132,6 @@ export default class StateIdle implements State {
     ui.off("goldenBetChanged", this.onGoldenBet);
     ui.off("autoplayArmed", this.onAutoplayArmed);
     ui.off("cheatSelected", this.onOneShot);
-    ui.off("buySelected", this.onOneShot);
+    ui.off("buySelected", this.onBuy);
   }
 }
