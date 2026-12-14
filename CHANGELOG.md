@@ -1,5 +1,12 @@
 # Changelog
 
+# [1.4.0](https://github.com/david-naski/slot-wild-rose/compare/v1.3.0...v1.4.0) (2026-12-14)
+
+
+### Features
+
+* keep a bought feature selected until turned off (slot-kit 0.6.0) ([f3975ad](https://github.com/david-naski/slot-wild-rose/commit/f3975ad0ba7a5a334199e34b971914b8caa4c825))
+
 # [1.3.0](https://github.com/david-naski/slot-wild-rose/compare/v1.2.0...v1.3.0) (2026-12-09)
 
 
