@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.1](https://github.com/david-naski/slot-wild-rose/compare/v1.4.0...v1.4.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* random guest player when the URL has no playerId ([2236fb4](https://github.com/david-naski/slot-wild-rose/commit/2236fb4ab6c1349088f43b553919a9f881b2dfe2))
+
 # [1.4.0](https://github.com/david-naski/slot-wild-rose/compare/v1.3.0...v1.4.0) (2026-12-14)
 
 
