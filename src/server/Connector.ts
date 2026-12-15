@@ -9,11 +9,12 @@
  */
 import { Connector as KitConnector, LOCAL_ENGINE_URL } from "@naskistudios/slot-kit";
 import type { InitResponse, SpinResponse } from "./types";
+import { guestPlayerId } from "./player";
 
 const DEFAULT_GAME_ID = "wild-rose";
 
 export class Connector extends KitConnector<InitResponse, SpinResponse> {
   constructor() {
-    super({ gameId: DEFAULT_GAME_ID, playerId: "player233", localUrl: LOCAL_ENGINE_URL });
+    super({ gameId: DEFAULT_GAME_ID, playerId: guestPlayerId(), localUrl: LOCAL_ENGINE_URL });
   }
 }
